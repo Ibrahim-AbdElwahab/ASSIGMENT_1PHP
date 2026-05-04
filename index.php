@@ -147,44 +147,44 @@ $commonValues = array_intersect($arr1, $arr2);
 echo implode(" - ", $commonValues);
 
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>E-commerce Calculator</title>
-</head>
-<body>
+// <!DOCTYPE html>
+// <html>
+// <head>
+//     <title>E-commerce Calculator</title>
+// </head>
+// <body>
 
-<form method="POST" action="">
-    <input type="text" name="price" placeholder="Product Price" required>
-    <input type="text" name="quantity" placeholder="Quantity" required>
-    <button type="submit">Calculate</button>
-</form>
+// <form method="POST" action="">
+//     <input type="text" name="price" placeholder="Product Price" required>
+//     <input type="text" name="quantity" placeholder="Quantity" required>
+//     <button type="submit">Calculate</button>
+// </form>
 
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $price = $_POST['price'];
-    $quantity = $_POST['quantity'];
+// if ($_SERVER["REQUEST_METHOD"] == "POST") {
+//     $price = $_POST['price'];
+//     $quantity = $_POST['quantity'];
 
-    if (!is_numeric($price) || !is_numeric($quantity)) {
-        echo "<p>Error: You must enter numbers only.</p>";
-    } elseif ($price < 0 || $quantity < 0) {
-        echo "<p>Error: Negative numbers are not allowed.</p>";
-    } else {
-        $totalPrice = $price * $quantity;
+//     if (!is_numeric($price) || !is_numeric($quantity)) {
+//         echo "<p>Error: You must enter numbers only.</p>";
+//     } elseif ($price < 0 || $quantity < 0) {
+//         echo "<p>Error: Negative numbers are not allowed.</p>";
+//     } else {
+//         $totalPrice = $price * $quantity;
         
-        if ($totalPrice < 1000) {
-            $discount = 0.10; 
-        } else {
-            $discount = 0.15; 
-        }
+//         if ($totalPrice < 1000) {
+//             $discount = 0.10; 
+//         } else {
+//             $discount = 0.15; 
+//         }
 
-        $discountAmount = $totalPrice * $discount;
-        $finalPrice = $totalPrice - $discountAmount;
+//         $discountAmount = $totalPrice * $discount;
+//         $finalPrice = $totalPrice - $discountAmount;
 
-        echo "<p>Total price before discount: " . $totalPrice . " EGP</p>";
-        echo "<p>Total price after discount: " . $finalPrice . " EGP</p>";
-    }
-}
+//         echo "<p>Total price before discount: " . $totalPrice . " EGP</p>";
+//         echo "<p>Total price after discount: " . $finalPrice . " EGP</p>";
+//     }
+// }
 
 
-</body>
-</html>
+// </body>
+// </html>
